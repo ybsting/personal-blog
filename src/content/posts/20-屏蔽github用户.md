@@ -16,8 +16,13 @@ description: "搜索时屏蔽github上指定用户发布的项目。"
 
 gpt为我推荐了`GitHub 中文化`脚本。这款脚本除了支持汉化，还支持净化搜索，自带内置规则黑名单，也支持自定义规则。
 
-edge脚本链接：
+脚本链接：
+
+- edge 浏览器：
 https://microsoftedge.microsoft.com/addons/detail/github-%E4%B8%AD%E6%96%87%E5%8C%96/ahhkmjnecgfpaegcfpolmlfijmldhmbk
+
+- Chrome 浏览器：
+https://chromewebstore.google.com/detail/github-chinese/bgjbinlidnenibphgepagdkodcohgibe
 
 如果想要跨设备共享屏蔽黑名单：可以不同的设备登录同一个edge账号，这样可以同步插件信息；也可以在云端保存一个黑名单，不同设备浏览器插件都调用获取该黑名单信息。
 
